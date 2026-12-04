@@ -30,3 +30,20 @@ Estar **siempre aprendiendo nuevas formas de hacer ethical hacking**:
 - Cuando las técnicas convencionales fallen, buscar alternativas nuevas.
 - Añadir lo aprendido a los cheatsheets de `Comando Rapido/` y a los writeups del vault.
 - Mantener los ficheros de una sola herramienta actualizados con cualquier técnica nueva.
+
+## Política 4 — Correo al cliente (solo bajo petición)
+
+**Solo cuando el usuario lo pida** (nunca de forma automática), redactar un correo para el cliente o empresa tras terminar el pentesting:
+
+- Informar que se han encontrado **vulnerabilidades** durante el test (resumen claro, sin tecnicismos innecesarios).
+- Indicar el **riesgo** de cada hallazgo (crítico/alto/medio/bajo).
+- Proponer **soluciones y recomendaciones de remediación** para cada una.
+- Tono profesional y confidencial; cerrar ofreciendo una sesión de seguimiento para verificar los parches.
+
+## Política 5 — Auto-informe del pentest
+
+Al terminar un pentest (flujo de la Política 2), **generar el informe automáticamente en Markdown**, sin que el usuario lo pida:
+
+- Guardarlo en la carpeta `informes/` (crearla si no existe) con nombre `<fecha> - <nombre máquina o cliente>.md`.
+- Contenido: resumen ejecutivo, alcance, fases ejecutadas (puertos, usuarios, explotación, post-explotación), **todas las herramientas usadas** con sus comandos, hallazgos con nivel de riesgo y recomendaciones.
+- Cerrar con las lecciones aprendidas y apuntar lo nuevo a `Comando Rapido/` si hizo falta (Política 3).
