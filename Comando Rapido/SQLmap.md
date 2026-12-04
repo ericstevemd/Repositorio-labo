@@ -75,7 +75,7 @@ o, equivalentemente:
 ```
 
 - En **Monitor silencioso** la respuesta correcta fue `HTTP/1.0 302 FOUND` con `Location: /internal/dashboard` y cookie de sesión nueva.
-- Si funciona desde el navegador, se puede automatizar con hydra (ver `Fuerza bruta y crackeo.md`, sección 2) o dejarlo a sqlmap con `--forms`.
+- Si funciona desde el navegador, se puede automatizar con hydra (ver `Hydra.md`) o dejarlo a sqlmap con `--forms`.
 
 ## 6. Resultados habituales
 

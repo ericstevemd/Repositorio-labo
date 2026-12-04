@@ -106,4 +106,4 @@ export TERM=xterm
 - El módulo usa `spawn` + `net.Socket`, así que no depende de `/dev/tcp` (más portable que la variante bash).
 - Si el objetivo solo permite `execSync`, usa la variante corta con `bash -i`.
 - Cambia `HOST`/`PORT` por la IP y el puerto de tu listener.
-- Comandos relacionados: `Comando Rapido/Penelope — reverse shell.md`, `Comando Rapido/Shells y transferencia.md`.
+- Comandos relacionados: `Comando Rapido/Penelope.md`, `Comando Rapido/Reverse shells.md`.

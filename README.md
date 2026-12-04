@@ -8,7 +8,7 @@ Laboratorio de ciberseguridad, desde nivel **principiante** hasta nivel **profes
 | --- | --- |
 | `Principiante/` | Máquinas y laboratorios de nivel básico |
 | `intermedio/` | Laboratorios de nivel intermedio |
-| `avazado/` | Laboratorios de nivel avanzado |
+| `avanzado/` | Laboratorios de nivel avanzado |
 | `Comando Rapido/` | Cheatsheets y comandos rápidos (Nmap, etc.) |
 
 ## Contenido
@@ -19,25 +19,23 @@ Laboratorio de ciberseguridad, desde nivel **principiante** hasta nivel **profes
 
 ### Comandos rápidos
 
-| Archivo | Contenido |
+Cada archivo de `Comando Rapido/` trata **una sola herramienta**. El índice completo, ordenado por categoría, está en [`Comando Rapido/README.md`](Comando Rapido/README.md).
+
+| Categoría | Herramientas |
 | --- | --- |
-| `Comando Rapido/Nmap.md` | Escaneo de puertos y scripts |
-| `Comando Rapido/Enumeracion web.md` | gobuster, wfuzz, ffuf, whatweb, CeWL, `/etc/hosts`, SSRF |
-| `Comando Rapido/Comandos básicos.md` | SSH, SCP, `net`, FTP anónimo, telnet/banners, DNS, `tar`/`unzip`, `strings`, base64, historial |
-| `Comando Rapido/WordPress y wpscan.md` | Enumeración de usuarios, fuerza bruta y exploits de plugins |
-| `Comando Rapido/SQLmap.md` | Inyección SQL, JWT/Bearer y volcado de bases de datos |
-| `Comando Rapido/Fuerza bruta y crackeo.md` | hydra, John the Ripper, esteganografía |
-| `Comando Rapido/SMB y Active Directory.md` | smbclient, netexec, Kerberos, LDAP, WinRM |
-| `Comando Rapido/Shells y transferencia.md` | Reverse shells, msfvenom, FTP, RDP, subida de archivos |
-| `Comando Rapido/Escalada de privilegios Linux.md` | sudo, GTFOBins, SUID, cron, PATH, wildcard injection en `tar` |
-| `Comando Rapido/Escalada de privilegios Windows.md` | Privilegios, JuicyPotato, PetitPotam, servicios |
-| `Comando Rapido/Penelope — reverse shell.md` | Handler de reverse shells con hooks de post-explotación |
-| `Comando Rapido/Reverse shell Node.js.md` | Payloads de reverse shell para apps Node.js/Express (módulo y socket) |
-| `Comando Rapido/THM — comandos rápidos.md` | RDP (`xfreerdp`), credenciales en el registro, servicios Windows |
+| `Comando Rapido/` | Reconocimiento: `Nmap`, `Whatweb`, `DNS`, `Enum4linux-ng` |
+| | Enumeración web: `Gobuster`, `Ffuf`, `Wfuzz`, `Curl`, `CeWL`, `Wordlists`, `Wpscan`, `Searchsploit`, `SQLmap` |
+| | Fuerza bruta: `Hydra`, `John the Ripper`, `Hashcat`, `Kerbrute` |
+| | SMB/AD: `Smbclient`, `Netexec`, `Rpcclient`, `Ldapsearch`, `Impacket`, `Responder`, `PowerView`, `PowerShell ActiveDirectory`, `Mimikatz` |
+| | Windows: `Windows (cmd)`, `Net`, `Reg`, `Wmic`, `Sc`, `Icacls`, `Certutil`, `Evil-WinRM`, `Xfreerdp`, `JuicyPotato`, `PetitPotam` |
+| | Shells: `Netcat`, `Reverse shells`, `Reverse shell Node.js`, `Msfvenom`, `Penelope` |
+| | Conexión: `SSH`, `FTP`, `Telnet`, `Wget`, `Python`, `Zip y tar` |
+| | Privesc Linux: `Sudo y su`, `Find`, `Cron`, `Pspy`, `Mysql`, `Fail2ban-client` |
+| | Esteganografía: `Steghide`, `Stegcracker` |
 
 ## Cómo usarlo
 
-1. Navega a la carpeta según tu nivel (`Principiante`, `intermedio`, `avazado`).
+1. Navega a la carpeta según tu nivel (`Principiante`, `intermedio`, `avanzado`).
 2. Revisa la nota de cada máquina: reconocimiento, enumeración, explotación y escalada de privilegios, con los comandos y las capturas de cada paso.
 3. Consulta `Comando Rapido/` para los cheatsheets de herramientas.
 

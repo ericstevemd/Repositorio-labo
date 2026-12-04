@@ -139,7 +139,7 @@ Solo **uno** de los dos usuarios tiene el fichero (`ftp_flag.txt`, 18 bytes).
 
 **P7 → `THM{321452667098}`**
 
-> Ver `Comando Rapido/Fuerza bruta y crackeo.md` y `Comando Rapido/Comandos básicos.md` (FTP).
+> Ver `Comando Rapido/Hydra.md` y `Comando Rapido/FTP.md`.
 
 ---
 
@@ -186,4 +186,4 @@ Tras el escaneo sigiloso, recargar la página y aparece la flag.
 4. **Los IDS del CTF se pueden evadir** con scans que no llevan flags (`-sN`, FIN, Xmas) y bajando la velocidad (`-T2/-T3`).
 5. Una sola línea cubre la mitad de la sala: `nmap -p- -sV -sC MACHINE_IP`.
 
-> Comandos relacionados: `Comando Rapido/Nmap.md`, `Comando Rapido/Fuerza bruta y crackeo.md`, `Comando Rapido/Comandos básicos.md`.
+> Comandos relacionados: `Comando Rapido/Nmap.md`, `Comando Rapido/Hydra.md`, `Comando Rapido/FTP.md`.

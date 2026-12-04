@@ -131,7 +131,7 @@ module.exports = 'ok';
 ```
 
 - `module.exports = 'ok'` hace que el *Preview* no se queje mientras el socket trabaja en segundo plano.
-- Escuchando en Kali con **Penelope** en el 4444 (ver `Comando Rapido/Penelope — reverse shell.md`).
+- Escuchando en Kali con **Penelope** en el 4444 (ver `Comando Rapido/Penelope.md`).
 
 ---
 
@@ -247,4 +247,4 @@ En las capturas se corta aquí, pero el home de `svc-drop` ya deja las herramien
 6. **Lee la salida completa del nmap**: el error `Error resolving "sV"` (falta el guion) habría arruinado el escaneo si no lo hubieras corregido.
 7. **Penelope aguanta varias sesiones** — shell 1 (navegación) y shell 2 (`backup/`) sin perder el hilo.
 
-> Comandos relacionados: `Comando Rapido/Nmap.md`, `Comando Rapido/Enumeracion web.md`, `Comando Rapido/Reverse shell Node.js.md`, `Comando Rapido/Penelope — reverse shell.md`, `Comando Rapido/Fuerza bruta y crackeo.md`, `Comando Rapido/Shells y transferencia.md`, `Comando Rapido/SMB y Active Directory.md`.
+> Comandos relacionados: `Comando Rapido/Nmap.md`, `Comando Rapido/Gobuster.md`, `Comando Rapido/Reverse shell Node.js.md`, `Comando Rapido/Penelope.md`, `Comando Rapido/John the Ripper.md`, `Comando Rapido/Reverse shells.md`, `Comando Rapido/Netexec.md`.
