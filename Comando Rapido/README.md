@@ -91,6 +91,8 @@ Un archivo por herramienta. Busca la categoría y abre la herramienta directamen
 | Herramienta | Uso |
 | --- | --- |
 | `Sudo y su.md` | `sudo -l`, GTFOBins, PATH hijack, reutilización de `su` |
+| `NFS.md` | Shares, `/etc/exports`, montaje y escalada `no_root_squash` |
+| `PrivEsc Linux Kernel.md` | Exploit de kernel (Dirty COW, overlayfs…) + abuso de sudo y SUID |
 | `Find.md` | Binarios SUID y recogida de banderas |
 | `Cron.md` | Cron writable y scripts SUID |
 | `Pspy.md` | Ver procesos en segundo plano |
